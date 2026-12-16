@@ -1,0 +1,27 @@
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Username</th>
+        <th>Role</th>
+    </tr>
+
+    <?php
+    $query = "SELECT * FROM users";
+    $hasil = mysqli_query($koneksi, $query);
+
+    while ($baris = mysqli_fetch_assoc($hasil)) {
+    ?>
+
+    <tr>
+        <td><?php echo $baris['id_user']; ?></td>
+        <td><?php echo $baris['username']; ?></td>
+        <td><?php echo $baris['role']; ?></td>
+    </tr>
+
+    <?php
+    }
+    ?>
+</table>
+</body>
+</html>
